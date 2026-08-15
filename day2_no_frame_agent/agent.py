@@ -38,7 +38,7 @@ if __name__ == '__main__':
     while user_input!="exit":
         user_input=input("YOU>>\n")
 
-        history=messages.conversation(user_input)
+        history=messages.conversation(user_input,content)
 
         content=agent.run(history)
         print("Chat>>\n"+content)

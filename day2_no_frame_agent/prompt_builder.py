@@ -32,15 +32,15 @@ class User_Messages():
         # self.user_input = user_input
 
         self.messages=[
-            ("system", self.prompt2),
-            ("user", user_input),
+            {"role":"system","content": self.prompt2},
+            {"role":"user","content": user_input},
         ]
         for m in self.messages:
             self.history.append(m)
 
 
-    def conversation(self,user_input:str)->list:
-        self.history.append(("system", self.prompt2))
-        self.history.append(("user", user_input))
+    def conversation(self,user_input:str,re:str)->list:
+        self.history.append({"role":"assistant","content": re})
+        self.history.append({"role":"user","content": user_input},)
         return self.history
 
