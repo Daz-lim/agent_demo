@@ -1,2 +1,2 @@
 # agent_demo
-a try of construct an agent
+try to construct an agent
